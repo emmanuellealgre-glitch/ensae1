@@ -1,4 +1,4 @@
-def bonjour(nom="Leia Organa"):
+def bonjour(nom="Han Solo"):
     print(f"Bonjour {nom} !")
 
 
